@@ -19,3 +19,14 @@ DataSet dataset = new DataSet();
 ```
 
 https://github.com/dipree/github-markdown/labels/demo
+
+```mermaid
+stateDiagram
+    direction LR
+    Input --> Blackbox
+    Blackbox --> Output
+    state Blackbox {
+      direction LR
+      🪄 
+    }
+```
