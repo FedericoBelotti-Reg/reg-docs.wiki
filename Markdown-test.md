@@ -3,10 +3,10 @@ Titolo grande
 ## Subtitle
 Sottotitolo
 ### Smaller title
-Testo h3
+Testo h3  
 
-> [!NOTE]  
-> Highlights information that users should take into account, even when skimming.
+[!NOTE]  
+Highlights information that users should take into account, even when skimming.
 
 > [!IMPORTANT]  
 > Crucial information necessary for users to succeed.
