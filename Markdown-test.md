@@ -13,3 +13,7 @@ Testo h3
 
 > [!WARNING]  
 > Critical content demanding immediate user attention due to potential risks.
+
+```csharp
+DataSet dataset = new DataSet();
+```
